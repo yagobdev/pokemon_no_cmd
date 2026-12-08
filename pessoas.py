@@ -4,7 +4,7 @@ import random
 from pokemon import *
 
 NOMES = [
-        'Yago', 'Marcos', 'Regina', 'Yara', 'João', 'Ash', 'Gary'
+        'Yago', 'Thaina', 'Maria', 'João', 'Ash', 'Gary'
     ]
 
 POKEMON = [
